@@ -1,0 +1,6 @@
+# Çevresel değişkenler ve şifreler
+.env
+
+# Python sanal ortam dosyaları (Bunlar da atılmaz)
+.venv/
+__pycache__/
